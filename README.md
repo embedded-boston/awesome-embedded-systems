@@ -175,6 +175,7 @@ gdc compiler. The main focus is STM32 controllers but the library and build tool
 ### Other Lists
 
 - [Single File Libs](https://github.com/nothings/single_file_libs) - Single File libraries for C++ and C. Some might be useful for embedded systems use.
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 
 ### Podcasts
 
