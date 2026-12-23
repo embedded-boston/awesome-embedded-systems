@@ -226,6 +226,7 @@ gdc compiler. The main focus is STM32 controllers but the library and build tool
 Cross-platform build system. Continuous and IDE integration. Arduino and ARM mbed compatible
 - [Energia](http://energia.nu) - Energia is an open-source electronics prototyping platform, it brings the Wiring and Arduino framework to the Texas Instruments MSP430 based LaunchPad, it includes an IDE that is based on Processing.
 - [XOD](https://xod.io) - An open source visual programming platform for Arduino-compatible boards.
+- [TricoreKit](https://github.com/winterlzd/tricore-gcc-macos-arm64) - Native Apple Silicon toolchain for Infineon AURIX firmware development, flashing and debugging.
 
 ### Embedded Linux
 
